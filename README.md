@@ -1,2 +1,17 @@
-# Pharmacy_balsam
-Integrated Pharmacy Management System 
+# 🌿 نظام "بلسم" لإدارة الصيدليات وذكاء الأعمال
+**Balsam Pharmacy Management System**
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python)
+![Tkinter](https://img.shields.io/badge/Tkinter-GUI-green?style=for-the-badge)
+
+## 📌 عن المشروع
+نظام "بلسم" هو حل برمجي متكامل لتبسيط عمليات الصيدليات في السوق المحلي. يقدم لوحة قيادة تفاعلية ونقاط بيع قوية تدعم الفراطة والكسور وتعدد طرق الدفع، لضمان تحكم إداري كامل.
+
+## 🚀 الميزات الأساسية
+- 📊 **لوحة قيادة تفاعلية (Dashboard):** عرض لحظي للمبيعات والأرباح.
+- 💳 **نقطة بيع ذكية (POS):** دعم طرق الدفع المخصصة والتنبيه الحي.
+- 📦 **إدارة المخزون:** تحديث الأسعار ودعم بيع الشرائط.
+- 💾 **الأمان:** نسخ احتياطي تلقائي ونظام فصل للصلاحيات.
+
+## 👨‍💻 فريق العمل
+مشروع مقدم لمقرر System Analysis and Design - 2 بإشراف د. أبو ذر.
